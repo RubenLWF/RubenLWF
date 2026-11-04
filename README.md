@@ -1,3 +1,3 @@
 ### Hi, I am Ruben 👋
 
-I am a Master's Information Security Technology student at [Eindhoven University of Technology](https://www.tue.nl/en/)
+Master's student in Information Security Technology at [TU/e](https://www.tue.nl/en/) and Digital Innovation Officer at [GEWIS](https://gewis.nl).
